@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-03T20:30:18.920Z",
+ "updated": "2026-12-05T02:22:45.143Z",
  "status": {
+  "coles": "failed, kept old prices",
   "woolworths": "failed, kept old prices",
   "aldi": "failed, kept old prices",
-  "coles": "failed, kept old prices",
   "costco": "failed, kept old prices"
  }
 }
